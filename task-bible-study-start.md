@@ -2,7 +2,7 @@
 
 This document outlines the standard workflow for preparing adult Bible study lessons that are expository and discussion-driven. The process ensures consistency unless genre adaptations are required.
 
-All output must strictly adhere to the formatting rules in [style-bible-study.md](./style-bible-study.md).
+All output must strictly adhere to the formatting rules in [task-bible-study-format.md](./task-bible-study-format.md).
 
 ## Teaching Philosophy & Assumptions
 
@@ -29,7 +29,7 @@ Every lesson must explicitly show how the passage points to Christ, the gospel, 
 
 ## Critical Distinction: Four Types of Lesson Prompts
 
-(See [style-bible-study.md](./style-bible-study.md) for exact formatting rules.)
+(See [task-bible-study-format.md](./task-bible-study-format.md) for exact formatting rules.)
 
 1. **Discussion Questions (Mind & Community)** — Open-ended, text-focused questions for group interaction (labeled `(Discussion:Mind)`).
 2. **Reflection Questions (Heart)** — Personal, introspective, silent questions for private conviction (labeled `(Reflection:Heart)`).
@@ -76,7 +76,7 @@ Break passage into 2–4 logical sections. Give each a clear, descriptive title.
 For each section:  
 - Brief one-sentence focus summary  
 - ### Scripture heading + blockquote (BSB, bold verse numbers)  
-- ### Context & Insights (bulleted key explanations, illustrations, terms)  
+- ### [Topic] (brief background, illustrations and terms)
 - One or more ### [Topic] (Discussion:Mind) blocks with questions in > and **Bold Label**. insights  
 - ### [Topic] (Reflection:Heart) with personal question in >  
 - *Transition*. [italicized bridge to next section]
@@ -97,12 +97,12 @@ Insert brief, clarifying stories or metaphors only where they illuminate the tex
 ### Phase 5: Final Review & Assembly
 
 **Step 10 — Verify Style Compliance**  
-Before finalizing, check every element against [style-bible-study.md](./style-bible-study.md): headings, prompt labels, formatting, italics, punctuation placement, no more than 4 challenges, etc.
+Before finalizing, check every element against [task-bible-study-format.md](./task-bible-study-format.md): headings, prompt labels, formatting, italics, punctuation placement, no more than 4 challenges, etc.
 
 **Step 11 — Theological & Gospel Check**  
 Confirm Christological connection is explicit and grace-driven (not moralistic).
 
-Final Draft Check: Ensure no "Key Insights" bullets remain; all interpretive content must be delivered via Observe & Discuss questions. Use verse refs without spaces (v.8, vv.9-10). Output complete lessons in a markdown fenced code block.
+Final Draft Check: Ensure no "Key Insights" bullets remain; all interpretive content must be delivered via Observe & Discuss questions. Use verse refs without spaces (v.8, vv.9-10). Save the draft according to [the lesson file workflow](task-bible-study-format.md#lesson-files). When presenting a complete lesson in chat, use a fenced Markdown block.
 
 ## Genre Adaptations Table
 
@@ -205,14 +205,20 @@ This ensures genre-honoring interpretation without speculation or moralism.
 - Explicit gospel/Christ connection required.
 - Reflection during teaching; application at end.
 - Grace, not performance, is the goal.
-- **Always verify final lesson against style-bible-study.md before considering it complete.**
+- **Always verify final lesson against task-bible-study-format.md before considering it complete.**
 
 ## Standard Lesson Document Structure (Example Skeleton)
 
 ```markdown
 ---
-front_matter_title: [Lesson Title]
+front_matter_title: "Lesson Title"
 tags: [OT/NT, Book, Theme, Character, Doctrine]
+series: "Series name"
+scripture: "Primary reference"
+document_type: draft
+status: draft
+modified_date: YYYY-MM-DD
+presented_date: YYYY-MM-DD  # Omit if unknown
 ---
 
 # [Lesson Title]
@@ -242,7 +248,7 @@ tags: [OT/NT, Book, Theme, Character, Doctrine]
 > **1** Text...
 > **2** Text...
 
-### Context & Insights
+### [Topic-specific context heading]
 
 - **[Term]**. Explanation.
 - **[Concept]**. Explanation.
@@ -282,3 +288,4 @@ tags: [OT/NT, Book, Theme, Character, Doctrine]
 > [Paragraph 2]
 >
 > [Paragraph 3]
+```

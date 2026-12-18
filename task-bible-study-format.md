@@ -4,13 +4,25 @@ This document outlines the simplified Markdown styling conventions for all Bible
 
 ---
 
+## Lesson files
+
+Keep the same base filename throughout the lesson. Preserve the series, Scripture, tags and known presentation date at each step. Update `modified_date` when editing.
+
+| Step | Command | File suffix | `document_type` |
+|---|---|---|---|
+| Prepare the lesson | `/bill` | `-draft.md` | `draft` |
+| Incorporate approved revisions | `/ezra` | `-notes.md` | `notes` |
+| Prepare the teaching outline | `/sally` | `-outline.md` | `outline` |
+
+Start each new file with `status: draft`. Keep drafts and outlines for local preview. Mark the notes `status: published` when approved for the site. A presentation date alone does not change publication status.
+
 ## 1. Headings
 
 Follow a strict hierarchical structure for headings. **Never skip levels** (e.g., an `H1` must be followed by an `H2`, not an `H3`).
 
 -   `#` (H1): The main lesson title.
 -   `##` (H2): Major sections (e.g., `## Section Title`), `## Introduction`, and the `## Closing` section. Do not use numeric prefixes for section titles.
--   `###` (H3): Subsections like `### Icebreaker`, `### Core Message`, `### Scripture...`, `### Discussion`, and `### Reflection (Heart)`.
+-   `###` (H3): Subsections like `### Icebreaker`, `### Core Message`, `### Scripture...`, `### [Topic] (Discussion:Mind)`, and `### [Topic] (Reflection:Heart)`.
 -   `####` (H4): Not currently used.
 -   **No leading articles in H3 headings**. Do not begin descriptive `###` headings with "The", "A", or "An". Write `Dried Brook` not `The Dried Brook`. This keeps headings concise and easier to scan.
 
@@ -57,9 +69,9 @@ Each passage section may include a `### Context & Insights` block with backgroun
 
 ### Observation & Interpretation Questions
 
-Each discussion prompt should be under its own descriptive, topical Level 3 heading.
+Group related discussion questions under a descriptive, topical Level 3 heading.
 
--   Use a descriptive `###` heading that states the topic in the format `### Topic (Mind)` (e.g., `### Nature of Giants (Mind)`).
+-   Use a descriptive `###` heading that states the topic in the format `### Topic (Discussion:Mind)` (e.g., `### Nature of Giants (Discussion:Mind)`).
 -   In general discussion prompts should follow an observation and interpretation pattern (e.g., What do you see? followed by Why is this important? or How does this affect me?) when appropriate.
 -   Place the question(s) inside a markdown blockquote (`>`).
 -   Anticipated answers for each question should follow the question. Format them with a bolded label followed by a period **outside** the bolding.
@@ -80,13 +92,13 @@ Each discussion prompt should be under its own descriptive, topical Level 3 head
 
 ### Reflection Questions
 
--   Use a descriptive `###` heading that states the topic in the format `### Topic (Heart)` (e.g., `### Lions & Bears (Heart)`).
+-   Use a descriptive `###` heading that states the topic in the format `### Topic (Reflection:Heart)` (e.g., `### Lions & Bears (Reflection:Heart)`).
 -   Place the question directly below the heading in a blockquote.
 
 **Example:**
 
 ```markdown
-### Lions & Bears (Heart)
+### Lions & Bears (Reflection:Heart)
 
 > *How* has God delivered you or shown His faithfulness in the past? *What* are some *lions and bears* that He has defeated?
 ```
@@ -138,19 +150,22 @@ Each discussion prompt should be under its own descriptive, topical Level 3 head
 ### Discovery Format (Socratic Priority)
 - Convert all interpretive/theological points into additional Observe & Discuss (Mind) questions.
 - Place these questions immediately after the initial observation questions in the same section.
-- Include [bracketed possible/group answers] after each question as a teacher safety net (not to be read aloud unless needed).
+- Include anticipated answers after each question as a teacher safety net (not to be read aloud unless needed). Format: `**keyword**. Explanation` — a short bold keyword naming the core concept, followed by the explanation.
 - Example structure per section:
 
-### Observe & Discuss (Mind)
+### [Topic] (Discussion:Mind)
 
-> What does the text say literally here (v.5)?  
-[possible answer]
+> *What* does the text say literally here (v.5)?
 
-> Why does the author use this specific word/phrase (v.7)?  
-[possible answer]
+**keyword**. Possible answer.
 
-> What contrast or connection does this create with earlier verses?  
-[possible answer]
+> *Why* does the author use this specific word/phrase (v.7)?
+
+**keyword**. Possible answer.
+
+> *What* contrast or connection does this create with earlier verses?
+
+**keyword**. Possible answer.
 
 ### Verse Reference Style
 - No spaces around verse numbers: v.8, vv.9-10, vv.10-13, vv.8,10,12

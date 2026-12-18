@@ -75,7 +75,7 @@ Present a concise **Delta Report** with:
 
 ### 5. Lock In Learnings
 After approval:
-- Suggest updating task-bible-study-style.md with distilled DNA (if stylistic).
+- Suggest updating task-bible-study-format.md with distilled DNA (if stylistic).
 - Flag any major changes for the main system prompt (e.g., new output rule).
 - End with: “This refinement is now locked in. Ready for the next lesson or task?”
 

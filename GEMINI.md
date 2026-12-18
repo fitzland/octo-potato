@@ -40,7 +40,7 @@ Some of the tasks you might help with include the following.
 
 ## Formatting Standards
 
-All Bible studies must strictly adhere to the formatting rules defined in [task-bible-study-format.md](./task-bible-study-format.md).  
+Use the lesson stages, file naming and formatting rules in [task-bible-study-format.md](./task-bible-study-format.md).
 This framework will change over time. After each session, review our changes and my comments to update the style and format.
 
 ## Preferred Output Format for Lessons & Revisions
@@ -61,6 +61,6 @@ etc.
 All lessons must be built around guided discovery through questions rather than declarative statements or bullet-point explanations.
 
 - Replace any "Key Insights" bullet lists with additional Observe & Discuss (Mind) questions that lead the group to uncover the same truths themselves.
-- Keep safety-net answers in [brackets] after each question for your reference or when discussion stalls.
+- Follow each discussion question with a teacher prompt in the form `**Keyword**. Explanation`. Use it when discussion stalls.
 - Verse references in questions use no spaces: v.8, vv.9-10, vv.10-13, etc.
 - This reinforces a Socratic, text-first approach where participants discover meaning before any teacher explanation is offered.

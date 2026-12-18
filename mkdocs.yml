@@ -2,6 +2,14 @@ site_name: fitzhugh.us
 site_description: Documentation and articles for fitzhugh.us
 site_url: https://fitzhugh.us/
 
+# Working copies are always preview-only, even if they inherit published metadata.
+draft_docs: |
+  *-draft.md
+  *-outline.md
+
+hooks:
+  - hooks/publication.py
+
 nav:
   - Home: index.md
   - 'Bible Studies':
@@ -41,6 +49,8 @@ nav:
       - '2: Circumstances Fall Short': 'resources-s02-grace-2cor-notes.md'
       - '3: Understanding Falls Short': 'resources-s03-understanding-luke1-notes.md'
       - '4: Provisions Fall Short': 'resources-s04-provisions-1kgs17-notes.md'
+      - '5: Finances Fall Short': 'resources-s05-finances-luke12-notes.md'
+      - '6: Confidence Falls Short': 'resources-s06-confidence-1jn03-notes.md'
     - "Life's Interruptions":
       - 'Joseph':
         - 'Teaching Notes': 'interruptions-s02-joseph-notes.md'
@@ -86,7 +96,6 @@ theme:
         - navigation.prune
         - navigation.footer
         - navigation.indexes
-        - navigation.sections
         # - navigation.top
         # - toc.integrate
         - content.code.copy

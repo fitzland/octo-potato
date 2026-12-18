@@ -13,11 +13,11 @@ The primary goal is to enhance a bible study lesson by comparing it with an exte
 
 ## Process
 
-1.  **Identify Key Information:** From the user's request or the lesson file itself, determine the Bible book and chapter number.
+1.  **Identify Key Information:** From the user's request or the lesson file itself, determine the Bible book and all chapters covered by the passage. Repeat steps 2 and 3 for each chapter.
 
 2.  **Construct Biblehub URL:** Create the URL for the corresponding chapter summary on Biblehub using the following format:
     `https://biblehub.com/chaptersummaries/[BibleBook]/[BibleChapter].htm`
-    - Replace `[BibleBook]` with the name of the bible book (e.g., `genesis`).
+    - Replace `[BibleBook]` with the name of the bible book (e.g., `genesis` or `1_john`).
     - Replace `[BibleChapter]` with the chapter number (e.g., `1`).
     - Note: The book name in the URL should be lowercase.
 
@@ -43,3 +43,9 @@ The primary goal is to enhance a bible study lesson by comparing it with an exte
 7.  **Present Suggestions:**
     - Present the formulated suggestions to the user for review.
     - Do not modify the lesson file directly. Wait for the user's feedback and approval before applying any changes.
+
+8.  **Write -notes.md (after approval):**
+    - Once Jeff approves suggestions (fully or selectively), incorporate the approved additions into the complete lesson.
+    - Save the enriched lesson as a `-notes.md` file — same base name as the input with `-draft.md` replaced by `-notes.md` (e.g., `resources-s06-draft.md` → `resources-s06-notes.md`).
+    - Set `document_type: notes` in the front matter.
+    - Follow [the lesson file workflow](task-bible-study-format.md#lesson-files) for metadata and publication status. Preserve the original draft.

@@ -28,16 +28,16 @@ tags:
     - [Theme or character]
 series: [Series name]
 scripture: [Primary passage, e.g. "Matthew 5:13-16"]
-document_type: [notes | sermon | sermon-script | book-notes | technical | page]
+document_type: [draft | notes | outline | sermon | sermon-script | book-notes | technical | page]
 status: [draft | published]
 modified_date: YYYY-MM-DD
-presented_date: YYYY-MM-DD   # Bible study lessons only
+presented_date: YYYY-MM-DD   # Bible study lessons when known
 ---
 ```
 
 ## Markdown Style Guide for Bible Study Lessons
 
-Source: `task-bible-study-format.md`
+Follow [the lesson workflow and formatting guide](task-bible-study-format.md) for file stages, publication status and lesson style.
 
 ### Headings
 
@@ -63,7 +63,7 @@ Source: `task-bible-study-format.md`
 
 ### Lesson Prompts
 
-**Discussion (Mind)** — descriptive `###` heading with `(Discussion:Mind)` label, question in `>` blockquote, anticipated answers with bolded label outside bold:
+**Discussion (Mind)** — descriptive `###` heading with `(Discussion:Mind)` label, question in `>` blockquote, anticipated answers with a bold label followed by a period:
 
 ```markdown
 ### Past Experiences (Discussion:Mind)
@@ -110,7 +110,7 @@ Source: `task-bible-study-format.md`
 ### Pedagogical Rules
 
 - Socratic priority: convert interpretive points into Observe & Discuss (Mind) questions
-- Include [bracketed possible answers] as teacher safety net (not read aloud unless needed)
+- Include anticipated answers as teacher safety net (not read aloud unless needed) — format: `**keyword**. Explanation` (short bold keyword naming the core concept, then the explanation)
 - All interpretive content delivered via questions — no "Key Insights" bullet dumps
 - Progression must flow: observe → interpret → reflect → apply
 
@@ -118,8 +118,9 @@ Source: `task-bible-study-format.md`
 
 | Command | Purpose |
 |---|---|
-| `/bs-new` | Prepare a new lesson from scratch |
-| `/bs-revise` | Supplement an existing lesson via Biblehub |
+| `/bill` | Build a new lesson from scratch → `-draft.md` |
+| `/ezra` | Enrich a draft with Biblehub + local notes → `-notes.md` |
+| `/sally` | Audit and build teaching outline → `-outline.md` |
 | `/bs-walkthrough` | Simulate a live teaching session |
-| `/bs-refine` | Audit and improve the system |
-| `/bs-pdf [file]` | Convert a finalized lesson to dark-mode tablet PDF |
+| `/bs-refine` | Audit and improve the system task files |
+| `/pdf-tablet [file]` | Convert a finalized lesson to dark-mode tablet PDF |

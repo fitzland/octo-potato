@@ -7,7 +7,7 @@ tags:
     - Naaman
     - Sermon
 modified_date: 2026-02-28
-presented_date: 2026-02-29
+# Presentation date unconfirmed. The original entry was 2026-02-29.
 front_matter_title: 'Sermon: God''s Hand in Restoring Lives'
 series: Elisha Series
 scripture: 2 Kings 5:1-19
